@@ -358,6 +358,19 @@ try {
     $hiddenTestCasesPassed = 0;
     $totalHiddenTestCases = 0;
 
+    function normalizeOutput($output) {
+        // Convert all line endings to LF
+        $output = str_replace(["\r\n", "\r"], "\n", $output);
+        // Trim trailing whitespace from each line
+        $lines = explode("\n", $output);
+        $lines = array_map('rtrim', $lines);
+        // Remove empty lines at the end
+        while (count($lines) > 0 && empty(end($lines))) {
+            array_pop($lines);
+        }
+        return implode("\n", $lines);
+    }
+
     foreach ($testCases as $index => $testCase) {
         $isVisible = isset($testCase['is_visible']) ? $testCase['is_visible'] : 1;
         
@@ -376,6 +389,12 @@ try {
             [$sourceFile, $executableFile, $tempDir, $langConfig['mainclass'] ?? 'Solution'],
             $langConfig['run']
         );
+        
+        // For Python, use the wrapper script
+        if ($language === 'python') {
+            $runCmd = getCompilerCommand('python', 'python') . ' "../scripts/python_wrapper.py" "' . $sourceFile . '"';
+        }
+        
         $runCmd .= " < " . escapeshellarg($inputFile) . " > " . escapeshellarg($outputFile) . " 2>> " . escapeshellarg($errorFile);
 
         $startTime = microtime(true);
@@ -389,8 +408,9 @@ try {
             throw new Exception("Runtime Error: " . $error);
         }
 
-        $output = trim(file_get_contents($outputFile));
-        $expected = trim($testCase['test_output']);
+        // Normalize both the actual output and expected output
+        $output = normalizeOutput(file_get_contents($outputFile));
+        $expected = normalizeOutput($testCase['test_output']);
         $passed = $output === $expected;
         $allPassed = $allPassed && $passed;
 

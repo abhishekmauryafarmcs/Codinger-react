@@ -22,6 +22,19 @@ function debug_log($message) {
     file_put_contents($log_file, $message, FILE_APPEND);
 }
 
+function normalizeOutput($output) {
+    // Convert all line endings to LF
+    $output = str_replace(["\r\n", "\r"], "\n", $output);
+    // Trim trailing whitespace from each line
+    $lines = explode("\n", $output);
+    $lines = array_map('rtrim', $lines);
+    // Remove empty lines at the end
+    while (count($lines) > 0 && empty(end($lines))) {
+        array_pop($lines);
+    }
+    return implode("\n", $lines);
+}
+
 try {
     session_start();
     require_once '../config/db.php';
@@ -185,11 +198,14 @@ try {
         [$sourceFile, $executableFile, $tempDir, $langConfig['mainclass'] ?? 'Solution'],
         $langConfig['run']
     );
-    $runCmd .= " < " . escapeshellarg($inputFile) . " > " . escapeshellarg($outputFile) . " 2>> " . escapeshellarg($errorFile);
     
-    debug_log("Run command: " . $runCmd);
+    // For Python, use the wrapper script
+    if ($language === 'python') {
+        $runCmd = getCompilerCommand('python', 'python') . ' "../scripts/python_wrapper.py" "' . $sourceFile . '"';
+    }
+    
+    $runCmd .= " < " . escapeshellarg($inputFile) . " > " . escapeshellarg($outputFile) . " 2>> " . escapeshellarg($errorFile);
 
-    // Set timeout for execution (5 seconds)
     $startTime = microtime(true);
     $runOutput = [];
     $runStatus = 0;
@@ -198,11 +214,11 @@ try {
 
     if ($runStatus !== 0) {
         $error = file_get_contents($errorFile);
-        debug_log("Runtime error: " . $error);
         throw new Exception("Runtime Error: " . $error);
     }
 
-    $output = file_get_contents($outputFile);
+    // Normalize the output
+    $output = normalizeOutput(file_get_contents($outputFile));
 
     // Clean up temporary files
     cleanupTempDir($tempDir);
@@ -210,8 +226,9 @@ try {
     // Discard any PHP output and warnings
     ob_end_clean();
 
-    // Return the result as JSON
+    // Return the result
     echo json_encode([
+        'status' => 'success',
         'output' => $output,
         'executionTime' => $executionTime
     ]);

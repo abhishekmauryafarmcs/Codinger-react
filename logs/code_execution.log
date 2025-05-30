@@ -2880,3 +2880,329 @@ SyntaxError: unmatched ')'
 [2025-05-24 10:42:48] Java code saved to: ../temp/68318687d7c19/Solution.java with class name: Solution
 [2025-05-24 10:42:48] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/68318687d7c19/Solution.java"
 [2025-05-24 10:42:50] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/68318687d7c19" Solution < "../temp/68318687d7c19/input.txt" > "../temp/68318687d7c19/output.txt" 2>> "../temp/68318687d7c19/error.txt"
+[2025-05-27 09:20:01] Saved code to: ../temp/683567a126f42/solution.cpp
+[2025-05-27 09:20:01] Compile command: g++ "../temp/683567a126f42/solution.cpp" -o "../temp/683567a126f42/solution.exe"
+[2025-05-27 09:20:05] Compilation error: ../temp/683567a126f42/solution.cpp: In function 'int main()':
+../temp/683567a126f42/solution.cpp:8:5: error: expected ',' or ';' before 'return'
+     return 0;
+     ^~~~~~
+
+[2025-05-27 09:47:38] Saved code to: ../temp/68356e1a19216/solution.cpp
+[2025-05-27 09:47:38] Compile command: g++ "../temp/68356e1a19216/solution.cpp" -o "../temp/68356e1a19216/solution.exe"
+[2025-05-27 09:47:40] Run command: "../temp/68356e1a19216/solution.exe" < "../temp/68356e1a19216/input.txt" > "../temp/68356e1a19216/output.txt" 2>> "../temp/68356e1a19216/error.txt"
+[2025-05-27 09:47:41] Saved code to: ../temp/68356e1d25c86/solution.cpp
+[2025-05-27 09:47:41] Compile command: g++ "../temp/68356e1d25c86/solution.cpp" -o "../temp/68356e1d25c86/solution.exe"
+[2025-05-27 09:47:42] Run command: "../temp/68356e1d25c86/solution.exe" < "../temp/68356e1d25c86/input.txt" > "../temp/68356e1d25c86/output.txt" 2>> "../temp/68356e1d25c86/error.txt"
+[2025-05-27 09:48:21] Saved code to: ../temp/68356e4546f09/solution.cpp
+[2025-05-27 09:48:21] Compile command: g++ "../temp/68356e4546f09/solution.cpp" -o "../temp/68356e4546f09/solution.exe"
+[2025-05-27 09:48:22] Compilation error: ../temp/68356e4546f09/solution.cpp: In function 'int main()':
+../temp/68356e4546f09/solution.cpp:7:5: error: expected ';' before 'return'
+     return 0;
+     ^~~~~~
+
+[2025-05-27 09:48:40] Saved code to: ../temp/68356e5893a38/solution.cpp
+[2025-05-27 09:48:40] Compile command: g++ "../temp/68356e5893a38/solution.cpp" -o "../temp/68356e5893a38/solution.exe"
+[2025-05-27 09:48:41] Run command: "../temp/68356e5893a38/solution.exe" < "../temp/68356e5893a38/input.txt" > "../temp/68356e5893a38/output.txt" 2>> "../temp/68356e5893a38/error.txt"
+[2025-05-27 09:51:44] Saved code to: ../temp/68356f10b3d41/solution.py
+[2025-05-27 09:51:44] Run command: python "../temp/68356f10b3d41/solution.py" < "../temp/68356f10b3d41/input.txt" > "../temp/68356f10b3d41/output.txt" 2>> "../temp/68356f10b3d41/error.txt"
+[2025-05-27 09:51:45] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68356f10b3d41\solution.py", line 2, in <module>
+    print(Positive)
+          ^^^^^^^^
+NameError: name 'Positive' is not defined
+
+[2025-05-27 09:53:06] Detected Java class name: Solution - Will use Solution instead
+[2025-05-27 09:53:07] Java code will be saved as: ../temp/68356f62d551d/Solution.java
+[2025-05-27 09:53:07] Java code saved to: ../temp/68356f62d551d/Solution.java with class name: Solution
+[2025-05-27 09:53:07] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/68356f62d551d/Solution.java"
+[2025-05-27 09:53:09] Compilation error: ..\temp\68356f62d551d\Solution.java:4: error: cannot find symbol
+        a = Positive;
+        ^
+  symbol:   variable a
+  location: class Solution
+..\temp\68356f62d551d\Solution.java:4: error: cannot find symbol
+        a = Positive;
+            ^
+  symbol:   variable Positive
+  location: class Solution
+2 errors
+
+[2025-05-27 09:53:26] Saved code to: ../temp/68356f764d23b/solution.py
+[2025-05-27 09:53:26] Run command: python "../temp/68356f764d23b/solution.py" < "../temp/68356f764d23b/input.txt" > "../temp/68356f764d23b/output.txt" 2>> "../temp/68356f764d23b/error.txt"
+[2025-05-27 09:55:05] Saved code to: ../temp/68356fd9df607/solution.py
+[2025-05-27 09:55:05] Run command: python "../temp/68356fd9df607/solution.py" < "../temp/68356fd9df607/input.txt" > "../temp/68356fd9df607/output.txt" 2>> "../temp/68356fd9df607/error.txt"
+[2025-05-27 09:58:20] Saved code to: ../temp/6835709c8e3d4/solution.py
+[2025-05-27 09:58:20] Run command: python "../temp/6835709c8e3d4/solution.py" < "../temp/6835709c8e3d4/input.txt" > "../temp/6835709c8e3d4/output.txt" 2>> "../temp/6835709c8e3d4/error.txt"
+[2025-05-27 09:58:37] Saved code to: ../temp/683570ad670e3/solution.py
+[2025-05-27 09:58:37] Run command: python "../temp/683570ad670e3/solution.py" < "../temp/683570ad670e3/input.txt" > "../temp/683570ad670e3/output.txt" 2>> "../temp/683570ad670e3/error.txt"
+[2025-05-27 10:02:31] Saved code to: ../temp/683571976b616/solution.py
+[2025-05-27 10:02:31] Run command: python "../temp/683571976b616/solution.py" < "../temp/683571976b616/input.txt" > "../temp/683571976b616/output.txt" 2>> "../temp/683571976b616/error.txt"
+[2025-05-27 10:02:48] Saved code to: ../temp/683571a8d0ed2/solution.py
+[2025-05-27 10:02:48] Run command: python "../temp/683571a8d0ed2/solution.py" < "../temp/683571a8d0ed2/input.txt" > "../temp/683571a8d0ed2/output.txt" 2>> "../temp/683571a8d0ed2/error.txt"
+[2025-05-27 10:02:49] Runtime error:   File "C:\xampp\htdocs\codinger\temp\683571a8d0ed2\solution.py", line 2
+    print("Positive", end==)
+                           ^
+SyntaxError: invalid syntax
+
+[2025-05-27 10:03:41] Saved code to: ../temp/683571ddcc1a8/solution.py
+[2025-05-27 10:03:41] Run command: python "../temp/683571ddcc1a8/solution.py" < "../temp/683571ddcc1a8/input.txt" > "../temp/683571ddcc1a8/output.txt" 2>> "../temp/683571ddcc1a8/error.txt"
+[2025-05-27 10:03:42] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\683571ddcc1a8\solution.py", line 2, in <module>
+    print("Positive", end=='')
+                      ^^^
+NameError: name 'end' is not defined
+
+[2025-05-27 10:03:48] Saved code to: ../temp/683571e4233d8/solution.py
+[2025-05-27 10:03:48] Run command: python "../temp/683571e4233d8/solution.py" < "../temp/683571e4233d8/input.txt" > "../temp/683571e4233d8/output.txt" 2>> "../temp/683571e4233d8/error.txt"
+[2025-05-27 10:09:59] Saved code to: ../temp/68357357602ba/solution.py
+[2025-05-27 10:09:59] Run command: python "../temp/68357357602ba/solution.py" < "../temp/68357357602ba/input.txt" > "../temp/68357357602ba/output.txt" 2>> "../temp/68357357602ba/error.txt"
+[2025-05-27 10:10:12] Saved code to: ../temp/6835736418b42/solution.py
+[2025-05-27 10:10:12] Run command: python "../temp/6835736418b42/solution.py" < "../temp/6835736418b42/input.txt" > "../temp/6835736418b42/output.txt" 2>> "../temp/6835736418b42/error.txt"
+[2025-05-30 10:49:27] Saved code to: ../temp/683971173ffff/solution.py
+[2025-05-30 10:49:27] Run command: python "C:\xampp\htdocs\codinger\api/../scripts/python_wrapper.py" < "../temp/683971173ffff/solution.py" < "../temp/683971173ffff/input.txt" > "../temp/683971173ffff/output.txt" 2>> "../temp/683971173ffff/error.txt"
+[2025-05-30 10:49:37] Saved code to: ../temp/68397120e654d/solution.py
+[2025-05-30 10:49:37] Run command: python "C:\xampp\htdocs\codinger\api/../scripts/python_wrapper.py" < "../temp/68397120e654d/solution.py" < "../temp/68397120e654d/input.txt" > "../temp/68397120e654d/output.txt" 2>> "../temp/68397120e654d/error.txt"
+[2025-05-30 10:50:18] Saved code to: ../temp/6839714a23d5f/solution.py
+[2025-05-30 10:50:18] Run command: python "C:\xampp\htdocs\codinger\api/../scripts/python_wrapper.py" < "../temp/6839714a23d5f/solution.py" < "../temp/6839714a23d5f/input.txt" > "../temp/6839714a23d5f/output.txt" 2>> "../temp/6839714a23d5f/error.txt"
+[2025-05-30 10:50:39] Saved code to: ../temp/6839715f7cacf/solution.py
+[2025-05-30 10:50:39] Run command: python "C:\xampp\htdocs\codinger\api/../scripts/python_wrapper.py" < "../temp/6839715f7cacf/solution.py" < "../temp/6839715f7cacf/input.txt" > "../temp/6839715f7cacf/output.txt" 2>> "../temp/6839715f7cacf/error.txt"
+[2025-05-30 10:50:46] Saved code to: ../temp/68397166d75c1/solution.py
+[2025-05-30 10:50:46] Run command: python "C:\xampp\htdocs\codinger\api/../scripts/python_wrapper.py" < "../temp/68397166d75c1/solution.py" < "../temp/68397166d75c1/input.txt" > "../temp/68397166d75c1/output.txt" 2>> "../temp/68397166d75c1/error.txt"
+[2025-05-30 10:54:00] Saved code to: ../temp/68397228298dc/solution.py
+[2025-05-30 10:54:00] Run command: python "../scripts/python_wrapper.py" < "../temp/68397228298dc/solution.py" < "../temp/68397228298dc/input.txt" > "../temp/68397228298dc/output.txt" 2>> "../temp/68397228298dc/error.txt"
+[2025-05-30 10:56:40] Saved code to: ../temp/683972c86ec72/solution.py
+[2025-05-30 10:56:40] Run command: python "../scripts/python_wrapper.py" "../temp/683972c86ec72/solution.py" < "../temp/683972c86ec72/input.txt" > "../temp/683972c86ec72/output.txt" 2>> "../temp/683972c86ec72/error.txt"
+[2025-05-30 10:56:40] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\scripts\python_wrapper.py", line 60, in <module>
+    main()
+  File "C:\xampp\htdocs\codinger\scripts\python_wrapper.py", line 57, in main
+    exec(wrapper_code, {})
+  File "<string>", line 34, in <module>
+NameError: name 'abhishek' is not defined
+
+[2025-05-30 10:56:48] Saved code to: ../temp/683972d018afe/solution.py
+[2025-05-30 10:56:48] Run command: python "../scripts/python_wrapper.py" "../temp/683972d018afe/solution.py" < "../temp/683972d018afe/input.txt" > "../temp/683972d018afe/output.txt" 2>> "../temp/683972d018afe/error.txt"
+[2025-05-30 10:56:58] Saved code to: ../temp/683972da1b726/solution.py
+[2025-05-30 10:56:58] Run command: python "../scripts/python_wrapper.py" "../temp/683972da1b726/solution.py" < "../temp/683972da1b726/input.txt" > "../temp/683972da1b726/output.txt" 2>> "../temp/683972da1b726/error.txt"
+[2025-05-30 10:58:52] Saved code to: ../temp/6839734ca363d/solution.py
+[2025-05-30 10:58:52] Run command: python "../scripts/python_wrapper.py" "../temp/6839734ca363d/solution.py" < "../temp/6839734ca363d/input.txt" > "../temp/6839734ca363d/output.txt" 2>> "../temp/6839734ca363d/error.txt"
+[2025-05-30 10:58:53] Saved code to: ../temp/6839734ce96cd/solution.py
+[2025-05-30 10:58:53] Run command: python "../scripts/python_wrapper.py" "../temp/6839734ce96cd/solution.py" < "../temp/6839734ce96cd/input.txt" > "../temp/6839734ce96cd/output.txt" 2>> "../temp/6839734ce96cd/error.txt"
+[2025-05-30 10:59:34] Saved code to: ../temp/683973761fcda/solution.cpp
+[2025-05-30 10:59:34] Compile command: g++ "../temp/683973761fcda/solution.cpp" -o "../temp/683973761fcda/solution.exe"
+[2025-05-30 10:59:41] Run command: "../temp/683973761fcda/solution.exe" < "../temp/683973761fcda/input.txt" > "../temp/683973761fcda/output.txt" 2>> "../temp/683973761fcda/error.txt"
+[2025-05-30 10:59:42] Saved code to: ../temp/6839737ddcc56/solution.cpp
+[2025-05-30 10:59:42] Compile command: g++ "../temp/6839737ddcc56/solution.cpp" -o "../temp/6839737ddcc56/solution.exe"
+[2025-05-30 10:59:42] Run command: "../temp/6839737ddcc56/solution.exe" < "../temp/6839737ddcc56/input.txt" > "../temp/6839737ddcc56/output.txt" 2>> "../temp/6839737ddcc56/error.txt"
+[2025-05-30 11:01:16] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:01:16] Java code will be saved as: ../temp/683973dc69895/Solution.java
+[2025-05-30 11:01:16] Java code saved to: ../temp/683973dc69895/Solution.java with class name: Solution
+[2025-05-30 11:01:16] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/683973dc69895/Solution.java"
+[2025-05-30 11:01:18] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/683973dc69895" Solution < "../temp/683973dc69895/input.txt" > "../temp/683973dc69895/output.txt" 2>> "../temp/683973dc69895/error.txt"
+[2025-05-30 11:01:18] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:01:19] Java code will be saved as: ../temp/683973dee2891/Solution.java
+[2025-05-30 11:01:19] Java code saved to: ../temp/683973dee2891/Solution.java with class name: Solution
+[2025-05-30 11:01:19] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/683973dee2891/Solution.java"
+[2025-05-30 11:01:21] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/683973dee2891" Solution < "../temp/683973dee2891/input.txt" > "../temp/683973dee2891/output.txt" 2>> "../temp/683973dee2891/error.txt"
+[2025-05-30 11:03:06] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:03:06] Java code will be saved as: ../temp/6839744a6abd2/Solution.java
+[2025-05-30 11:03:06] Java code saved to: ../temp/6839744a6abd2/Solution.java with class name: Solution
+[2025-05-30 11:03:06] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/6839744a6abd2/Solution.java"
+[2025-05-30 11:03:08] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/6839744a6abd2" Solution < "../temp/6839744a6abd2/input.txt" > "../temp/6839744a6abd2/output.txt" 2>> "../temp/6839744a6abd2/error.txt"
+[2025-05-30 11:03:09] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:03:09] Java code will be saved as: ../temp/6839744d0a647/Solution.java
+[2025-05-30 11:03:09] Java code saved to: ../temp/6839744d0a647/Solution.java with class name: Solution
+[2025-05-30 11:03:09] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/6839744d0a647/Solution.java"
+[2025-05-30 11:03:11] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/6839744d0a647" Solution < "../temp/6839744d0a647/input.txt" > "../temp/6839744d0a647/output.txt" 2>> "../temp/6839744d0a647/error.txt"
+[2025-05-30 11:06:00] Saved code to: ../temp/683974f834989/solution.cpp
+[2025-05-30 11:06:00] Compile command: g++ "../temp/683974f834989/solution.cpp" -o "../temp/683974f834989/solution.exe"
+[2025-05-30 11:06:01] Compilation error: ../temp/683974f834989/solution.cpp:5:11: warning: missing terminating " character
+     cout<<"Positive;
+           ^
+../temp/683974f834989/solution.cpp:5:11: error: missing terminating " character
+     cout<<"Positive;
+           ^~~~~~~~~~
+../temp/683974f834989/solution.cpp: In function 'int main()':
+../temp/683974f834989/solution.cpp:6:5: error: expected primary-expression before 'return'
+     return 0;
+     ^~~~~~
+
+[2025-05-30 11:06:01] Saved code to: ../temp/683974f9134c0/solution.cpp
+[2025-05-30 11:06:01] Compile command: g++ "../temp/683974f9134c0/solution.cpp" -o "../temp/683974f9134c0/solution.exe"
+[2025-05-30 11:06:01] Compilation error: ../temp/683974f9134c0/solution.cpp:5:11: warning: missing terminating " character
+     cout<<"Positive;
+           ^
+../temp/683974f9134c0/solution.cpp:5:11: error: missing terminating " character
+     cout<<"Positive;
+           ^~~~~~~~~~
+../temp/683974f9134c0/solution.cpp: In function 'int main()':
+../temp/683974f9134c0/solution.cpp:6:5: error: expected primary-expression before 'return'
+     return 0;
+     ^~~~~~
+
+[2025-05-30 11:06:19] Saved code to: ../temp/6839750b5284e/solution.cpp
+[2025-05-30 11:06:19] Compile command: g++ "../temp/6839750b5284e/solution.cpp" -o "../temp/6839750b5284e/solution.exe"
+[2025-05-30 11:06:20] Run command: "../temp/6839750b5284e/solution.exe" < "../temp/6839750b5284e/input.txt" > "../temp/6839750b5284e/output.txt" 2>> "../temp/6839750b5284e/error.txt"
+[2025-05-30 11:06:20] Saved code to: ../temp/6839750ca0a51/solution.cpp
+[2025-05-30 11:06:20] Compile command: g++ "../temp/6839750ca0a51/solution.cpp" -o "../temp/6839750ca0a51/solution.exe"
+[2025-05-30 11:06:21] Run command: "../temp/6839750ca0a51/solution.exe" < "../temp/6839750ca0a51/input.txt" > "../temp/6839750ca0a51/output.txt" 2>> "../temp/6839750ca0a51/error.txt"
+[2025-05-30 11:27:24] Saved code to: ../temp/683979fc547ba/solution.cpp
+[2025-05-30 11:27:24] Compile command: g++ "../temp/683979fc547ba/solution.cpp" -o "../temp/683979fc547ba/solution.exe"
+[2025-05-30 11:27:25] Run command: "../temp/683979fc547ba/solution.exe" < "../temp/683979fc547ba/input.txt" > "../temp/683979fc547ba/output.txt" 2>> "../temp/683979fc547ba/error.txt"
+[2025-05-30 11:27:25] Saved code to: ../temp/683979fda8bfc/solution.cpp
+[2025-05-30 11:27:25] Compile command: g++ "../temp/683979fda8bfc/solution.cpp" -o "../temp/683979fda8bfc/solution.exe"
+[2025-05-30 11:27:26] Run command: "../temp/683979fda8bfc/solution.exe" < "../temp/683979fda8bfc/input.txt" > "../temp/683979fda8bfc/output.txt" 2>> "../temp/683979fda8bfc/error.txt"
+[2025-05-30 11:27:48] Saved code to: ../temp/68397a14ab722/solution.py
+[2025-05-30 11:27:48] Run command: python "../temp/68397a14ab722/solution.py" < "../temp/68397a14ab722/input.txt" > "../temp/68397a14ab722/output.txt" 2>> "../temp/68397a14ab722/error.txt"
+[2025-05-30 11:27:49] Saved code to: ../temp/68397a15027e1/solution.py
+[2025-05-30 11:27:49] Run command: python "../temp/68397a15027e1/solution.py" < "../temp/68397a15027e1/input.txt" > "../temp/68397a15027e1/output.txt" 2>> "../temp/68397a15027e1/error.txt"
+[2025-05-30 11:28:02] Saved code to: ../temp/68397a2219a82/solution.py
+[2025-05-30 11:28:02] Run command: python "../temp/68397a2219a82/solution.py" < "../temp/68397a2219a82/input.txt" > "../temp/68397a2219a82/output.txt" 2>> "../temp/68397a2219a82/error.txt"
+[2025-05-30 11:28:02] Saved code to: ../temp/68397a225ae82/solution.py
+[2025-05-30 11:28:02] Run command: python "../temp/68397a225ae82/solution.py" < "../temp/68397a225ae82/input.txt" > "../temp/68397a225ae82/output.txt" 2>> "../temp/68397a225ae82/error.txt"
+[2025-05-30 11:28:21] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:28:21] Java code will be saved as: ../temp/68397a356b7bf/Solution.java
+[2025-05-30 11:28:21] Java code saved to: ../temp/68397a356b7bf/Solution.java with class name: Solution
+[2025-05-30 11:28:21] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/68397a356b7bf/Solution.java"
+[2025-05-30 11:28:23] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/68397a356b7bf" Solution < "../temp/68397a356b7bf/input.txt" > "../temp/68397a356b7bf/output.txt" 2>> "../temp/68397a356b7bf/error.txt"
+[2025-05-30 11:28:23] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:28:24] Java code will be saved as: ../temp/68397a379ce79/Solution.java
+[2025-05-30 11:28:24] Java code saved to: ../temp/68397a379ce79/Solution.java with class name: Solution
+[2025-05-30 11:28:24] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/68397a379ce79/Solution.java"
+[2025-05-30 11:28:25] Run command: "C:\Program Files\Java\jdk-17\bin\java" -classpath "../temp/68397a379ce79" Solution < "../temp/68397a379ce79/input.txt" > "../temp/68397a379ce79/output.txt" 2>> "../temp/68397a379ce79/error.txt"
+[2025-05-30 11:31:08] Saved code to: ../temp/68397adc5e57c/solution.py
+[2025-05-30 11:31:08] Run command: python "../temp/68397adc5e57c/solution.py" < "../temp/68397adc5e57c/input.txt" > "../temp/68397adc5e57c/output.txt" 2>> "../temp/68397adc5e57c/error.txt"
+[2025-05-30 11:31:08] Runtime error:   File "C:\xampp\htdocs\codinger\temp\68397adc5e57c\solution.py", line 2
+    a= int(input("")
+           ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+
+[2025-05-30 11:31:08] Saved code to: ../temp/68397adca3ff4/solution.py
+[2025-05-30 11:31:08] Run command: python "../temp/68397adca3ff4/solution.py" < "../temp/68397adca3ff4/input.txt" > "../temp/68397adca3ff4/output.txt" 2>> "../temp/68397adca3ff4/error.txt"
+[2025-05-30 11:31:08] Runtime error:   File "C:\xampp\htdocs\codinger\temp\68397adca3ff4\solution.py", line 2
+    a= int(input("")
+           ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+
+[2025-05-30 11:31:53] Saved code to: ../temp/68397b090ee10/solution.py
+[2025-05-30 11:31:53] Run command: python "../temp/68397b090ee10/solution.py" < "../temp/68397b090ee10/input.txt" > "../temp/68397b090ee10/output.txt" 2>> "../temp/68397b090ee10/error.txt"
+[2025-05-30 11:31:53] Runtime error:   File "C:\xampp\htdocs\codinger\temp\68397b090ee10\solution.py", line 5
+    print(a+b)
+IndentationError: unexpected indent
+
+[2025-05-30 11:31:53] Saved code to: ../temp/68397b09573a0/solution.py
+[2025-05-30 11:31:53] Run command: python "../temp/68397b09573a0/solution.py" < "../temp/68397b09573a0/input.txt" > "../temp/68397b09573a0/output.txt" 2>> "../temp/68397b09573a0/error.txt"
+[2025-05-30 11:31:53] Runtime error:   File "C:\xampp\htdocs\codinger\temp\68397b09573a0\solution.py", line 5
+    print(a+b)
+IndentationError: unexpected indent
+
+[2025-05-30 11:31:56] Saved code to: ../temp/68397b0c6efb4/solution.py
+[2025-05-30 11:31:56] Run command: python "../temp/68397b0c6efb4/solution.py" < "../temp/68397b0c6efb4/input.txt" > "../temp/68397b0c6efb4/output.txt" 2>> "../temp/68397b0c6efb4/error.txt"
+[2025-05-30 11:31:56] Runtime error:   File "C:\xampp\htdocs\codinger\temp\68397b0c6efb4\solution.py", line 5
+    print(a+b)
+IndentationError: unexpected indent
+
+[2025-05-30 11:31:56] Saved code to: ../temp/68397b0cb0bde/solution.py
+[2025-05-30 11:31:56] Run command: python "../temp/68397b0cb0bde/solution.py" < "../temp/68397b0cb0bde/input.txt" > "../temp/68397b0cb0bde/output.txt" 2>> "../temp/68397b0cb0bde/error.txt"
+[2025-05-30 11:31:56] Runtime error:   File "C:\xampp\htdocs\codinger\temp\68397b0cb0bde\solution.py", line 5
+    print(a+b)
+IndentationError: unexpected indent
+
+[2025-05-30 11:32:17] Saved code to: ../temp/68397b217a8bf/solution.py
+[2025-05-30 11:32:17] Run command: python "../temp/68397b217a8bf/solution.py" < "../temp/68397b217a8bf/input.txt" > "../temp/68397b217a8bf/output.txt" 2>> "../temp/68397b217a8bf/error.txt"
+[2025-05-30 11:32:17] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397b217a8bf\solution.py", line 2, in <module>
+    a= int(input(""))
+       ^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '11 9'
+
+[2025-05-30 11:32:17] Saved code to: ../temp/68397b21c18d1/solution.py
+[2025-05-30 11:32:17] Run command: python "../temp/68397b21c18d1/solution.py" < "../temp/68397b21c18d1/input.txt" > "../temp/68397b21c18d1/output.txt" 2>> "../temp/68397b21c18d1/error.txt"
+[2025-05-30 11:32:18] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397b21c18d1\solution.py", line 2, in <module>
+    a= int(input(""))
+       ^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-50 49'
+
+[2025-05-30 11:34:41] Saved code to: ../temp/68397bb1d234c/solution.py
+[2025-05-30 11:34:41] Run command: python "../temp/68397bb1d234c/solution.py" < "../temp/68397bb1d234c/input.txt" > "../temp/68397bb1d234c/output.txt" 2>> "../temp/68397bb1d234c/error.txt"
+[2025-05-30 11:34:42] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397bb1d234c\solution.py", line 2, in <module>
+    a= int(input())
+       ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '11 9'
+
+[2025-05-30 11:34:42] Saved code to: ../temp/68397bb227c67/solution.py
+[2025-05-30 11:34:42] Run command: python "../temp/68397bb227c67/solution.py" < "../temp/68397bb227c67/input.txt" > "../temp/68397bb227c67/output.txt" 2>> "../temp/68397bb227c67/error.txt"
+[2025-05-30 11:34:42] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397bb227c67\solution.py", line 2, in <module>
+    a= int(input())
+       ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-50 49'
+
+[2025-05-30 11:37:35] Saved code to: ../temp/68397c5ee63d9/solution.py
+[2025-05-30 11:37:35] Run command: python "../temp/68397c5ee63d9/solution.py" < "../temp/68397c5ee63d9/input.txt" > "../temp/68397c5ee63d9/output.txt" 2>> "../temp/68397c5ee63d9/error.txt"
+[2025-05-30 11:37:35] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397c5ee63d9\solution.py", line 3, in <module>
+    b= input()
+       ^^^^^^^
+EOFError: EOF when reading a line
+
+[2025-05-30 11:37:35] Saved code to: ../temp/68397c5f38d75/solution.py
+[2025-05-30 11:37:35] Run command: python "../temp/68397c5f38d75/solution.py" < "../temp/68397c5f38d75/input.txt" > "../temp/68397c5f38d75/output.txt" 2>> "../temp/68397c5f38d75/error.txt"
+[2025-05-30 11:37:35] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397c5f38d75\solution.py", line 3, in <module>
+    b= input()
+       ^^^^^^^
+EOFError: EOF when reading a line
+
+[2025-05-30 11:37:48] Saved code to: ../temp/68397c6c07442/solution.py
+[2025-05-30 11:37:48] Run command: python "../temp/68397c6c07442/solution.py" < "../temp/68397c6c07442/input.txt" > "../temp/68397c6c07442/output.txt" 2>> "../temp/68397c6c07442/error.txt"
+[2025-05-30 11:37:48] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397c6c07442\solution.py", line 2, in <module>
+    a= int(input())
+       ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '11 9'
+
+[2025-05-30 11:37:48] Saved code to: ../temp/68397c6c4dc2b/solution.py
+[2025-05-30 11:37:48] Run command: python "../temp/68397c6c4dc2b/solution.py" < "../temp/68397c6c4dc2b/input.txt" > "../temp/68397c6c4dc2b/output.txt" 2>> "../temp/68397c6c4dc2b/error.txt"
+[2025-05-30 11:37:48] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397c6c4dc2b\solution.py", line 2, in <module>
+    a= int(input())
+       ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-50 49'
+
+[2025-05-30 11:37:55] Saved code to: ../temp/68397c730a621/solution.py
+[2025-05-30 11:37:55] Run command: python "../temp/68397c730a621/solution.py" < "../temp/68397c730a621/input.txt" > "../temp/68397c730a621/output.txt" 2>> "../temp/68397c730a621/error.txt"
+[2025-05-30 11:37:55] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397c730a621\solution.py", line 2, in <module>
+    a = int(input())
+        ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '11 9'
+
+[2025-05-30 11:37:55] Saved code to: ../temp/68397c734b26f/solution.py
+[2025-05-30 11:37:55] Run command: python "../temp/68397c734b26f/solution.py" < "../temp/68397c734b26f/input.txt" > "../temp/68397c734b26f/output.txt" 2>> "../temp/68397c734b26f/error.txt"
+[2025-05-30 11:37:55] Runtime error: Traceback (most recent call last):
+  File "C:\xampp\htdocs\codinger\temp\68397c734b26f\solution.py", line 2, in <module>
+    a = int(input())
+        ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-50 49'
+
+[2025-05-30 11:42:03] Saved code to: ../temp/68397d6b06eae/solution.cpp
+[2025-05-30 11:42:03] Compile command: g++ "../temp/68397d6b06eae/solution.cpp" -o "../temp/68397d6b06eae/solution.exe"
+[2025-05-30 11:42:04] Saved code to: ../temp/68397d6c4a4f5/solution.cpp
+[2025-05-30 11:42:04] Compile command: g++ "../temp/68397d6c4a4f5/solution.cpp" -o "../temp/68397d6c4a4f5/solution.exe"
+[2025-05-30 11:42:41] Saved code to: ../temp/68397d9139c6a/solution.py
+[2025-05-30 11:42:41] Saved code to: ../temp/68397d917d03b/solution.py
+[2025-05-30 11:42:49] Saved code to: ../temp/68397d99196d0/solution.py
+[2025-05-30 11:42:49] Saved code to: ../temp/68397d995fa77/solution.py
+[2025-05-30 11:42:55] Saved code to: ../temp/68397d9f71e5a/solution.py
+[2025-05-30 11:42:55] Saved code to: ../temp/68397d9fb2777/solution.py
+[2025-05-30 11:43:29] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:43:30] Java code will be saved as: ../temp/68397dc1b38cc/Solution.java
+[2025-05-30 11:43:30] Java code saved to: ../temp/68397dc1b38cc/Solution.java with class name: Solution
+[2025-05-30 11:43:30] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/68397dc1b38cc/Solution.java"
+[2025-05-30 11:43:32] Detected Java class name: Solution - Will use Solution instead
+[2025-05-30 11:43:32] Java code will be saved as: ../temp/68397dc42b98d/Solution.java
+[2025-05-30 11:43:32] Java code saved to: ../temp/68397dc42b98d/Solution.java with class name: Solution
+[2025-05-30 11:43:32] Compile command: "C:\Program Files\Java\jdk-17\bin\javac" "../temp/68397dc42b98d/Solution.java"
