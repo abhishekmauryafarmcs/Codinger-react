@@ -1,0 +1,10 @@
+project_id = "jziojdmktoisqcxzmdpp"
+
+[api]
+port = 54321
+
+[db]
+shadow_port = 54322
+
+[studio]
+port = 54323

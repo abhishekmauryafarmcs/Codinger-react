@@ -4,12 +4,14 @@
   "description": "Coding contest platform",
   "main": "tunnel.js",
   "scripts": {
-    "tunnel": "node tunnel.js"
+    "tunnel": "node tunnel.js",
+    "installer": "node installer-server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "express": "^4.19.2",
     "localtunnel": "^2.0.2"
   }
 }
